@@ -2,163 +2,203 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080c0d">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b0e">
+  <meta name="description" content="Alex Joy, cybersecurity researcher and penetration tester in Kerala, India. Explore PhishLens, Network Scanner, application security skills, and training.">
   <title>Alex Joy — Cybersecurity Researcher &amp; Penetration Tester</title>
-  <meta name="description" content="Alex Joy, a cybersecurity researcher in Kerala, India. Explore PhishLens, Network Scanner, software projects, experience and certifications.">
   <link rel="canonical" href="https://alexjoy954.github.io/">
   <meta property="og:title" content="Alex Joy — Cybersecurity Researcher &amp; Penetration Tester">
-  <meta property="og:description" content="Explore my work in cybersecurity and software development, including PhishLens and Network Scanner.">
+  <meta property="og:description" content="Explore PhishLens, Network Scanner, technical skills and training.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://alexjoy954.github.io/">
   <meta property="og:image" content="https://alexjoy954.github.io/preview.png">
   <meta property="og:image:alt" content="Alex Joy, cybersecurity researcher and penetration tester in Kerala, India.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="aj.svg" type="image/svg+xml">
-  <link rel="preload" href="space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="site.js"></script>
+  <link rel="icon" type="image/svg+xml" href="assets/aj.svg">
+  <link rel="preload" href="assets/fonts/spacegrotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="main.js" defer></script>
 </head>
 <body>
-<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
-  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
-  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
-  <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
-  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
-  <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.79-.25.79-.56V20.6c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.39.97.1-.75.4-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.19-3.12-.12-.3-.52-1.48.12-3.08 0 0 .97-.32 3.2 1.19a11 11 0 0 1 5.82 0c2.22-1.51 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.08.74.81 1.19 1.85 1.19 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.17c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
-  <symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1H21Q23 1 23 3V21Q23 23 21 23H3Q1 23 1 21V3Q1 1 3 1M4.2 9.3h3.3V20H4.2zM5.85 4a1.92 1.92 0 1 0 0 3.84 1.92 1.92 0 1 0 0-3.84M9.6 9.3h3.2v1.48h.05c.45-.84 1.52-1.74 3.15-1.74 3.37 0 4 2.21 4 5.1V20h-3.33v-5.2c0-1.23-.02-2.84-1.73-2.84-1.73 0-2 1.36-2 2.75V20H9.6z"/></symbol>
-  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2q5 3 9 3c0 8-1 13-9 17C4 18 3 13 3 5q4 0 9-3Z"/><path d="m8.5 11.5 2.5 2.6 5-5"/></symbol>
-  <symbol id="code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6m-3-15-4 18"/></symbol>
-  <symbol id="terminal" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m6 9 3 3-3 3m6 0h5"/></symbol>
-</svg>
-<a class="skip" href="#about">Skip to content</a>
-<header>
-  <div class="wrap navbar">
-    <a class="brand" href="#about" aria-label="Alex Joy, back to top"><img width="48" height="36" src="aj.svg" alt="">Alex Joy</a>
-    <button class="toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false" hidden><span></span><span></span></button>
-    <nav aria-label="Main" id="nav">
-      <a href="#about" aria-current="location">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="button outline resume" href="Alex-Joy-Resume.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Résumé</a>
-  </div>
-</header>
-<main>
-  <section id="about" class="hero" aria-labelledby="name">
-    <div class="wrap intro">
-      <div class="copy">
-        <div class="location"><svg aria-hidden="true"><use href="#pin"/></svg> Kerala, India</div>
-        <h1 id="name">Alex Joy<span>.</span></h1>
-        <p class="role">Cybersecurity Researcher <span>/</span> Penetration Tester</p>
-        <p class="bio">I work on web, API and Android security. I build tools to help people check suspicious links and keep track of devices on their networks.</p>
-        <div class="actions">
-          <a class="button" href="#projects">View projects <svg aria-hidden="true"><use href="#down"/></svg></a>
-          <span class="divider"></span>
-          <a class="social" aria-label="GitHub" title="GitHub" href="https://github.com/Alexjoy954"><svg aria-hidden="true"><use href="#gh"/></svg></a>
-          <a class="social" aria-label="LinkedIn" title="LinkedIn" href="https://www.linkedin.com/in/alex-joy-543619279"><svg aria-hidden="true"><use href="#in"/></svg></a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .68A11.6 11.6 0 0 0 8.34 23.3c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.37.96.11-.75.41-1.26.74-1.55-2.58-.3-5.28-1.29-5.28-5.74 0-1.27.45-2.31 1.19-3.12-.12-.29-.52-1.48.12-3.08 0 0 .98-.31 3.19 1.19a11.1 11.1 0 0 1 5.8 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.79.12 3.08.74.81 1.19 1.85 1.19 3.12 0 4.46-2.71 5.44-5.29 5.73.41.36.78 1.07.78 2.16v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .68Z"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.15 1.4h17.7a1.76 1.76 0 0 1 1.75 1.75v17.7a1.76 1.76 0 0 1-1.75 1.75H3.15a1.76 1.76 0 0 1-1.75-1.75V3.15A1.76 1.76 0 0 1 3.15 1.4Zm1.55 8.1h3.15v9.8H4.7zm1.57-1.36a1.82 1.82 0 1 0 0-3.64 1.82 1.82 0 0 0 0 3.64Zm3.68 1.36h3.01v1.37H13a3.3 3.3 0 0 1 2.99-1.62c3.18 0 3.77 2.06 3.77 4.75v5.3h-3.14v-4.69c0-1.12-.02-2.56-1.56-2.56-1.57 0-1.81 1.22-1.81 2.48v4.77h-3.3z"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+    <symbol id="folder" viewBox="0 0 24 24"><path d="M2 18V6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/><path d="M2 10.5h20"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.6-8 12-8 12S4 15.6 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="cmd" viewBox="0 0 24 24"><path d="m3.5 5 7 7-7 7m10 0h8"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m6.5 6-5 6 5 6M17.5 6l5 6-5 6M14.5 3l-5 18"/></symbol>
+    <symbol id="world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><rect x="5.25" y="1.75" width="13.5" height="20.5" rx="2.8"/><path d="M11 18.5h2"/></symbol>
+    <symbol id="network" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4m-7 4v-4h14v4"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M4 15a2 2 0 0 1-1-1.8V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 1.5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  </svg>
+  <a class="skip" href="#home">Skip to content</a>
+  <header class="site-head">
+    <div class="shell bar">
+      <a class="brand" href="#home" aria-label="Alex Joy home"><img src="assets/aj.svg" width="55" height="38" alt="AJ"></a>
+      <nav id="main-nav" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#background">Background</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="head-actions">
+        <a class="resume btn" href="Alex-Joy-Resume.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Résumé</a>
+        <button class="menu" aria-label="Navigation menu" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero" aria-labelledby="name">
+      <div class="grid-art" aria-hidden="true"></div>
+      <div class="shell hero-inner">
+        <div class="intro">
+          <p class="greeting"><svg aria-hidden="true"><use href="#cmd"/></svg>Hello, I’m</p>
+          <h1 id="name">Alex Joy<span>.</span></h1>
+          <p class="role">Cybersecurity Researcher <span aria-hidden="true">/</span><span class="sr-only">and</span> Penetration Tester</p>
+          <p class="summary">I uncover security weaknesses, assess risks, and help strengthen applications, networks, and systems.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects"><svg aria-hidden="true"><use href="#folder"/></svg>View projects</a>
+            <a class="btn secondary" href="#contact"><svg aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/Alexjoy954" target="_blank" rel="noopener noreferrer" aria-label="Alex Joy on GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
+            <a href="https://www.linkedin.com/in/alex-joy-543619279" target="_blank" rel="noopener noreferrer" aria-label="Alex Joy on LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+            <span class="location"><svg aria-hidden="true"><use href="#pin"/></svg>Kerala, India</span>
+          </div>
+        </div>
+        <div class="portrait" aria-hidden="true">
+          <img src="assets/sculpture.webp" width="1402" height="1122" alt="" fetchpriority="high">
+          <i></i><i></i><i></i><i></i>
         </div>
       </div>
-      <div class="visual" aria-hidden="true">
-        <div class="grid"></div>
-        <div class="frame"><i></i><i></i><i></i><i></i></div>
-        <img class="print" src="fingerprint.webp" alt="" width="1240" height="1040" fetchpriority="high">
-        <div class="ray"></div>
-        <div class="ruler"></div>
+    </section>
+
+    <section id="projects" class="content shell" aria-labelledby="projects-title">
+      <div class="section-title">
+        <h2 id="projects-title">Featured projects</h2>
+        <a class="sub-link" href="https://github.com/Alexjoy954" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>View GitHub</a>
       </div>
-    </div>
-  </section>
-
-  <section id="projects" class="block wrap" aria-labelledby="work-heading">
-    <div class="heading">
-      <h2 id="work-heading">Selected projects</h2>
-      <a class="text-link more" href="https://github.com/Alexjoy954?tab=repositories">All repositories <svg aria-hidden="true"><use href="#external"/></svg></a>
-    </div>
-    <div class="cards">
-      <article>
-        <a href="https://github.com/Alexjoy954/phishlens" class="project" aria-label="PhishLens on GitHub">
-          <img class="art" width="600" height="214" alt="" src="lens.svg">
-          <h3>PhishLens<svg aria-hidden="true"><use href="#external"/></svg></h3>
-        </a>
-        <p>Check a URL for phishing risk without opening the destination page. Download a PDF report to share the results.</p>
-        <ul class="tags"><li>Python</li><li>FastAPI</li><li>React</li><li>SQLite</li></ul>
-        <details>
-          <summary>Project details</summary>
-          <p>I built a React interface for submitting a link and reviewing its risk score. The Python API combines domain information with reputation data so the user can investigate a link before deciding whether to visit it.</p>
-          <a class="text-link" href="https://github.com/Alexjoy954/phishlens">View on GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
-        </details>
-      </article>
-      <article>
-        <a href="https://github.com/Alexjoy954/network-scanner" class="project" aria-label="Network Scanner on GitHub">
-          <img class="art" width="600" height="214" alt="" src="network.svg">
-          <h3>Network Scanner<svg aria-hidden="true"><use href="#external"/></svg></h3>
-        </a>
-        <p>Keep an inventory of devices on a network. Export a CSV for spreadsheet review or a JSON file for another application.</p>
-        <ul class="tags"><li>Python</li><li>Standard library</li><li>CSV</li><li>JSON</li></ul>
-        <details>
-          <summary>Project details</summary>
-          <p>I built the inventory tool entirely with Python’s standard library. It requires no additional Python packages, and the two export formats let people use the same inventory in different workflows.</p>
-          <a class="text-link" href="https://github.com/Alexjoy954/network-scanner">View on GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
-        </details>
-      </article>
-    </div>
-    <details class="other">
-      <summary>More development projects</summary>
-      <div class="extra">
-        <div><h3>Collaborative coding platform</h3><p>I built role-based dashboards and real-time code editing, and used AI to turn project requirements into tasks for the team.</p></div>
-        <div><h3>Expense Tracker</h3><p>I created an app for recording, reviewing, updating and deleting individual expenses.</p></div>
-        <div><h3>Space Exodus</h3><p>I designed levels, simulated physics and tested gameplay in a 3D space environment built with Unity.</p></div>
+      <div class="projects">
+        <article class="project">
+          <div class="art lens" aria-hidden="true"></div>
+          <div class="project-copy">
+            <h3>PhishLens</h3>
+            <p>I built PhishLens to help people judge a suspicious link without opening it. The app explains its risk score and creates a PDF report.</p>
+            <ul class="tags" aria-label="PhishLens technologies"><li>Python</li><li>FastAPI</li><li>React</li><li>SQLite</li></ul>
+            <div class="project-actions">
+              <button type="button" data-project="lens" aria-haspopup="dialog">Project details <svg aria-hidden="true"><use href="#plus"/></svg></button>
+              <a href="https://github.com/Alexjoy954/phishlens" target="_blank" rel="noopener noreferrer" aria-label="View PhishLens on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+            </div>
+          </div>
+        </article>
+        <article class="project">
+          <div class="art globe" aria-hidden="true"></div>
+          <div class="project-copy">
+            <h3>Network Scanner</h3>
+            <p>I built a network inventory tool using only Python’s standard library. It presents results in the terminal and exports them for review.</p>
+            <ul class="tags" aria-label="Network Scanner technologies"><li>Python</li><li>CLI</li><li>CSV</li><li>JSON</li></ul>
+            <div class="project-actions">
+              <button type="button" data-project="inventory" aria-haspopup="dialog">Project details <svg aria-hidden="true"><use href="#plus"/></svg></button>
+              <a href="https://github.com/Alexjoy954/network-scanner" target="_blank" rel="noopener noreferrer" aria-label="View Network Scanner on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+            </div>
+          </div>
+        </article>
       </div>
-    </details>
-  </section>
+    </section>
 
-  <section id="skills" class="block wrap" aria-labelledby="skill-heading">
-    <h2 id="skill-heading">Technical skills</h2>
-    <div class="skills">
-      <div><svg aria-hidden="true"><use href="#shield"/></svg><h3>Security</h3><p>Web applications, APIs, Android, networks, Active Directory and the OWASP Top 10</p></div>
-      <div><svg aria-hidden="true"><use href="#code"/></svg><h3>Development</h3><p>Python, C, C++, FastAPI, React, SQLite and Unity 2D &amp; 3D</p></div>
-      <div><svg aria-hidden="true"><use href="#terminal"/></svg><h3>Systems &amp; tools</h3><p>Linux (Kali and Ubuntu), Burp Suite Pro, Nmap, JADX and Frida</p></div>
-    </div>
-  </section>
+    <section id="skills" class="content shell divided" aria-labelledby="skills-title">
+      <div class="section-title"><h2 id="skills-title">Technical skills</h2></div>
+      <div class="skills">
+        <div class="skill"><svg aria-hidden="true"><use href="#world"/></svg><h3>Web &amp; API security</h3><p>Web application testing, API security, OWASP Top 10, Burp Suite Pro</p></div>
+        <div class="skill"><svg aria-hidden="true"><use href="#phone"/></svg><h3>Android security</h3><p>Static and dynamic analysis, APK review, JADX, Frida</p></div>
+        <div class="skill"><svg aria-hidden="true"><use href="#network"/></svg><h3>Networks &amp; systems</h3><p>Network security, Active Directory, Linux, Kali, Ubuntu</p></div>
+        <div class="skill"><svg aria-hidden="true"><use href="#code"/></svg><h3>Development</h3><p>Python, C, C++, FastAPI, React, SQLite, Unity</p></div>
+      </div>
+    </section>
 
-  <section id="experience" class="block wrap" aria-labelledby="xp-heading">
-    <div class="history">
-      <div>
-        <h2 id="xp-heading">Experience &amp; education</h2>
-        <div class="timeline">
-          <div><span class="date">2025 · 4 months</span><h3>Unity Game Development Trainee</h3>
-            <p>Emergio Games, Kakkanad</p><p>I developed and tested player movement, collision detection and physics simulations in Unity.</p></div>
-          <div><span class="date">2022 – 2026</span><h3>B.Tech in Computer Science and Design</h3>
-            <p>APJ Abdul Kalam Technological University</p></div>
+    <section id="background" class="content shell divided" aria-labelledby="background-title">
+      <div class="section-title"><h2 id="background-title">Background</h2></div>
+      <div class="background">
+        <div class="history">
+          <h3>Education &amp; experience</h3>
+          <div class="entry">
+            <span class="date">2022 – 2026</span>
+            <h4>B.Tech in Computer Science and Design</h4>
+            <p>APJ Abdul Kalam Technological University</p>
+            <p>I built a collaborative coding platform that uses AI to turn requirements into tasks. Teams can edit code together and review submissions.</p>
+          </div>
+          <div class="entry">
+            <span class="date">2025 · 4 months</span>
+            <h4>Unity Game Development Trainee</h4>
+            <p>Emergio Games, Kakkanad</p>
+            <p>I worked on player movement, collision detection, and physics simulation, then tested how they fit together during gameplay.</p>
+          </div>
+        </div>
+        <div class="training">
+          <h3>Certifications &amp; training</h3>
+          <ul>
+            <li><div><h4>OCSP Certification</h4><p>Offenso Hackers Academy, Kochi</p></div><span class="date">2026</span></li>
+            <li><div><h4>TryHackMe · Top 30% globally</h4><p>Web security, Active Directory, and networks</p></div><span class="date">2026</span></li>
+            <li><div><h4>Mastercard Cybersecurity Job Simulation</h4><p>Forage</p></div><span class="date">2026</span></li>
+            <li><div><h4>ARISE In-House CTF</h4><p>Participant at Offenso Hackers Academy</p></div><span class="date">2026</span></li>
+            <li><div><h4>NPTEL Elite Certification</h4><p>Software and Conceptual Design, IIT Bombay</p></div><span class="date">2024</span></li>
+          </ul>
         </div>
       </div>
-      <div>
-        <h2>Certifications &amp; highlights</h2>
-        <ul class="awards">
-          <li><div>OCSP Certification<small>Offenso Hackers Academy, Kochi</small></div><span>2026</span></li>
-          <li><div>Top 30% globally<small>TryHackMe</small></div><span>2026</span></li>
-          <li><div>Mastercard Cybersecurity Job Simulation<small>Forage</small></div><span>2026</span></li>
-          <li><div>ARISE In-House CTF participant<small>Offenso Hackers Academy, Kochi</small></div><span>2026</span></li>
-          <li><div>NPTEL Elite · Software and Conceptual Design<small>IIT Bombay</small></div><span>2024</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="contact" class="block wrap" aria-labelledby="contact-heading">
-    <div>
-      <h2 id="contact-heading">Get in touch</h2>
-      <p>Have a question about a project or an opportunity in cybersecurity? Send me a message on LinkedIn.</p>
+    <section id="contact" class="contact divided" aria-labelledby="contact-title">
+      <div class="shell">
+        <h2 id="contact-title">Get in touch<span>.</span></h2>
+        <p>For security roles, project questions, or collaborations, email me.</p>
+        <div class="email-row">
+          <a href="mailto:joyalex470@gmail.com">joyalex470@gmail.com</a>
+          <button id="copy-button" type="button" title="Copy email address" aria-label="Copy email address"><svg aria-hidden="true"><use href="#copy"/></svg></button>
+          <span id="copy-message" role="status"></span>
+        </div>
+        <div class="connect">
+          <a class="sub-link" href="https://github.com/Alexjoy954" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <a class="sub-link" href="https://www.linkedin.com/in/alex-joy-543619279" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+          <a class="sub-link" href="Alex-Joy-Resume.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Résumé</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell"><span>© 2026 Alex Joy</span><a href="#home">Back to top</a></div></footer>
+  <dialog id="project-dialog" aria-label="Project details">
+    <div class="modal-inner">
+      <form method="dialog"><button aria-label="Close details" autofocus><svg aria-hidden="true"><use href="#plus"/></svg></button></form>
+      <div id="dialog-content"></div>
     </div>
-    <div class="actions">
-      <a class="button" href="https://www.linkedin.com/in/alex-joy-543619279"><svg aria-hidden="true"><use href="#in"/></svg>LinkedIn <svg aria-hidden="true"><use href="#external"/></svg></a>
-      <a class="button outline" href="https://github.com/Alexjoy954"><svg aria-hidden="true"><use href="#gh"/></svg>GitHub</a>
-    </div>
-  </section>
-</main>
-<footer class="wrap"><span>© Alex Joy</span><a class="text-link" href="#about">Back to top<svg aria-hidden="true"><use href="#down"/></svg></a></footer>
+  </dialog>
+  <template id="info-lens">
+    <p class="overline">Phishing risk analysis</p>
+    <h2>PhishLens</h2>
+    <p>How much can you learn about a link before anyone opens it? I built a web app that examines the URL, domain records, and certificate information without loading the destination page.</p>
+    <h3>Explaining the score</h3>
+    <p>PhishLens shows which indicators contributed to a score from 0 to 100. It keeps those signals separate from matches in threat intelligence sources. A high score flags a link for further review.</p>
+    <h3>Keeping a record</h3>
+    <p>The React dashboard lets a reviewer look up earlier results and export a PDF assessment. I used FastAPI for the backend and SQLite for the history.</p>
+    <a class="btn primary" href="https://github.com/Alexjoy954/phishlens" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>View on GitHub</a>
+  </template>
+  <template id="info-inventory">
+    <p class="overline">Network inventory</p>
+    <h2>Network Scanner</h2>
+    <p>How can someone take a quick look at a network inventory and still have a useful record to share? I built a Python command-line tool that presents the same results in three formats.</p>
+    <h3>Keeping the tool portable</h3>
+    <p>I used the Python standard library throughout, so the project has no third-party package dependencies.</p>
+    <h3>Making results reusable</h3>
+    <p>The terminal view is for a quick review. A CSV report opens in a spreadsheet, while JSON preserves a structured record for other software. Each report captures a point in time, so it can become outdated as the network changes.</p>
+    <a class="btn primary" href="https://github.com/Alexjoy954/network-scanner" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>View on GitHub</a>
+  </template>
 </body>
 </html>
