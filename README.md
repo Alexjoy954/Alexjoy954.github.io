@@ -2,7 +2,7 @@
 
 [View the website](https://alexjoy954.github.io/) · [GitHub profile](https://github.com/Alexjoy954)
 
-A static portfolio for my cybersecurity and software projects. The site includes a downloadable public résumé, interactive project dialogs and links to the source repositories.
+A static portfolio for my cybersecurity and software projects. The site includes interactive project dialogs and links to the source repositories.
 
 ## Running locally
 
@@ -11,7 +11,6 @@ From the repository root, run `python3 -m http.server 3000 --bind 127.0.0.1` and
 ## Maintenance
 
 - Update the project descriptions, credentials, contact details and links in `index.html`. Project details appear in the template elements near the end.
-- Keep the public résumé at `Alex-Joy-Resume.pdf`. Check its personal details before publishing an update.
 - `styles.css` controls layout and reduced-motion behavior. `main.js` manages mobile navigation, section highlighting, project dialogs and the email copy button.
 - GitHub Pages serves the repository root on the `main` branch. The `.nojekyll` file keeps the site static.
 
